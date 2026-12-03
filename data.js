@@ -168,6 +168,19 @@ window.PORTFOLIO = {
         "en": "Official B2 certification. Current self-assessed proficiency: C1, following nine months of academic and professional experience in Ireland."
       },
       "document": ""
+    },
+    {
+      "title": {
+        "es": "Microsoft Certified: Azure Fundamentals (AZ-900)",
+        "en": "Microsoft Certified: Azure Fundamentals (AZ-900)"
+      },
+      "period": "2024",
+      "org": "Microsoft",
+      "description": {
+        "es": "Certificación oficial de fundamentos de Azure y servicios en la nube.",
+        "en": "Official certification in Azure and cloud services fundamentals."
+      },
+      "document": ""
     }
   ],
   "events": [
@@ -284,7 +297,12 @@ window.PORTFOLIO = {
     "Teams",
     "Outlook",
     "Inglés C1 (nivel declarado) / English C1 (self-assessed)",
-    "Cambridge English B2 (09/2016)"
+    "Cambridge English B2 (09/2016)",
+    "Francés A1 / French A1",
+    "Alemán A1 / German A1",
+    "Italiano A1 / Italian A1",
+    "Japonés A1 / Japanese A1",
+    "Microsoft Azure Fundamentals (AZ-900)"
   ],
   "projects": [
     {
@@ -966,7 +984,7 @@ window.PORTFOLIO = {
       }
     }
   ],
-  "version": "0.4.0",
+  "version": "0.4.1",
   "siteUrl": "https://jmm-engineering.github.io/",
   "galleryItems": [
     {
@@ -1121,6 +1139,18 @@ window.PORTFOLIO = {
     },
     {
       "title": {
+        "es": "Certificado IoT",
+        "en": "IoT certificate"
+      },
+      "period": "2024-H1",
+      "org": "Escuela de Empresa / Nebrija",
+      "description": {
+        "es": "",
+        "en": ""
+      }
+    },
+    {
+      "title": {
         "es": "Defensa del TFG",
         "en": "Final degree project defence"
       },
@@ -1133,23 +1163,23 @@ window.PORTFOLIO = {
     },
     {
       "title": {
+        "es": "Incorporación a Fujitsu",
+        "en": "Joined Fujitsu"
+      },
+      "period": "2024-01",
+      "org": "Fujitsu",
+      "description": {
+        "es": "Sistemas Unix / IT",
+        "en": "Unix / IT systems"
+      }
+    },
+    {
+      "title": {
         "es": "Finalización del grado",
         "en": "Degree completion"
       },
       "period": "2024",
       "org": "Universidad de Sevilla",
-      "description": {
-        "es": "",
-        "en": ""
-      }
-    },
-    {
-      "title": {
-        "es": "Certificado IoT",
-        "en": "IoT certificate"
-      },
-      "period": "2024-H1",
-      "org": "Escuela de Empresa / Nebrija",
       "description": {
         "es": "",
         "en": ""
@@ -1169,14 +1199,14 @@ window.PORTFOLIO = {
     },
     {
       "title": {
-        "es": "Incorporación a Fujitsu",
-        "en": "Joined Fujitsu"
+        "es": "Certificación Microsoft AZ-900",
+        "en": "Microsoft AZ-900 certification"
       },
-      "period": "2024-01",
-      "org": "Fujitsu",
+      "period": "2024",
+      "org": "Microsoft",
       "description": {
-        "es": "Sistemas Unix / IT",
-        "en": "Unix / IT systems"
+        "es": "Azure Fundamentals.",
+        "en": "Azure Fundamentals."
       }
     },
     {
@@ -1193,18 +1223,6 @@ window.PORTFOLIO = {
     },
     {
       "title": {
-        "es": "Inicio del grado",
-        "en": "Started university degree"
-      },
-      "period": "2016",
-      "org": "Universidad de Sevilla",
-      "description": {
-        "es": "",
-        "en": ""
-      }
-    },
-    {
-      "title": {
         "es": "Certificación Cambridge English B2",
         "en": "Cambridge English B2 certification"
       },
@@ -1213,6 +1231,18 @@ window.PORTFOLIO = {
       "description": {
         "es": "Acreditación oficial B2 de inglés.",
         "en": "Official B2 English language certification."
+      }
+    },
+    {
+      "title": {
+        "es": "Inicio del grado",
+        "en": "Started university degree"
+      },
+      "period": "2016",
+      "org": "Universidad de Sevilla",
+      "description": {
+        "es": "",
+        "en": ""
       }
     }
   ]
