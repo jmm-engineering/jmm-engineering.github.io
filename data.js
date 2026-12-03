@@ -36,8 +36,8 @@ window.PORTFOLIO = {
       "period": "05/2025 – 08/2026",
       "org": "Ayesa",
       "description": {
-        "es": "Diseño de sistemas TIC, coordinación de un equipo de tres personas y defensa de propuestas técnico-económicas.",
-        "en": "ICT systems design, coordination of a three-person team and presentation of technical and commercial proposals."
+        "es": "Diseño e integración de sistemas TIC, redes IP/Ethernet y fibra óptica OS2; diseño de redes en anillo, replanteos, documentación técnica, cobertura TETRA y SCADA energético. Coordinación de un equipo de tres personas y defensa de propuestas técnico-económicas.",
+        "en": "ICT systems design and integration, IP/Ethernet and OS2 fibre networks; ring topology design, site surveys, technical documentation, TETRA coverage and energy SCADA. Coordination of a three-person team and presentation of technical and commercial proposals."
       }
     },
     {
@@ -48,8 +48,8 @@ window.PORTFOLIO = {
       "period": "01/2024 – 01/2025",
       "org": "Fujitsu",
       "description": {
-        "es": "Linux Red Hat, Windows Server, almacenamiento, backup y despliegue de agentes de seguridad.",
-        "en": "Linux Red Hat, Windows Server, storage, backup and security agent deployment."
+        "es": "Administración Linux Red Hat y Windows Server, virtualización, almacenamiento y backup; despliegue de CrowdStrike.",
+        "en": "Linux Red Hat and Windows Server administration, virtualization, storage and backup; CrowdStrike deployment."
       }
     },
     {
@@ -60,8 +60,8 @@ window.PORTFOLIO = {
       "period": "09/2022 – 05/2023",
       "org": "University College Cork",
       "description": {
-        "es": "Soporte de simulación para estudiantes de ingeniería eléctrica y mantenimiento de equipos.",
-        "en": "Simulation software support for electrical engineering students and equipment maintenance."
+        "es": "Soporte a estudiantes de ingeniería eléctrica mediante herramientas de simulación (LTspice, Falstad y CATIA), mantenimiento de equipos y gestión de proveedores.",
+        "en": "Electrical engineering student support using simulation tools (LTspice, Falstad and CATIA), equipment maintenance and supplier coordination."
       }
     }
   ],
@@ -153,6 +153,19 @@ window.PORTFOLIO = {
       "description": {
         "es": "Formación complementaria.",
         "en": "Additional training."
+      },
+      "document": ""
+    },
+    {
+      "title": {
+        "es": "Cambridge English B2",
+        "en": "Cambridge English B2"
+      },
+      "period": "09/2016",
+      "org": "Cambridge English",
+      "description": {
+        "es": "Certificación oficial B2. Nivel actual declarado: C1, tras nueve meses de experiencia académica y profesional en Irlanda.",
+        "en": "Official B2 certification. Current self-assessed proficiency: C1, following nine months of academic and professional experience in Ireland."
       },
       "document": ""
     }
@@ -248,7 +261,30 @@ window.PORTFOLIO = {
     "C/C++",
     "MATLAB",
     "HTML / CSS",
-    "English B2"
+    "LAN/WAN",
+    "QoS",
+    "RSTP/MRP",
+    "Cisco",
+    "HP ProCurve",
+    "OS2",
+    "Yagi",
+    "SIGIDEL 4.0",
+    "PLC",
+    "CrowdStrike",
+    "Windows Server",
+    "Virtualización / Virtualization",
+    "Almacenamiento y backup / Storage and backup",
+    "MySQL",
+    "CATIA",
+    "Arduino",
+    "PCB",
+    "LTspice",
+    "Falstad",
+    "Microsoft Office",
+    "Teams",
+    "Outlook",
+    "Inglés C1 (nivel declarado) / English C1 (self-assessed)",
+    "Cambridge English B2 (09/2016)"
   ],
   "projects": [
     {
@@ -930,7 +966,7 @@ window.PORTFOLIO = {
       }
     }
   ],
-  "version": "0.3.0",
+  "version": "0.4.0",
   "siteUrl": "https://jmm-engineering.github.io/",
   "galleryItems": [
     {
@@ -1165,6 +1201,18 @@ window.PORTFOLIO = {
       "description": {
         "es": "",
         "en": ""
+      }
+    },
+    {
+      "title": {
+        "es": "Certificación Cambridge English B2",
+        "en": "Cambridge English B2 certification"
+      },
+      "period": "2016-09",
+      "org": "Cambridge English",
+      "description": {
+        "es": "Acreditación oficial B2 de inglés.",
+        "en": "Official B2 English language certification."
       }
     }
   ]
